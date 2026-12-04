@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       renovate:
-        specifier: ^45.6.4
+        specifier: ^45.6.6
         version: 45.14.1(typanion@3.14.0)
 
 packages:
