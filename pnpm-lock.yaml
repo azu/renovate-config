@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       renovate:
-        specifier: ^45.39.1
+        specifier: ^45.39.3
         version: 45.43.9(typanion@3.14.0)
 
 packages:
@@ -146,15 +146,6 @@ packages:
 
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
-
-  '@containerbase/base@15.1.36':
-    resolution: {integrity: sha512-wf62PKuLR7oK2Z+2paYle/vHVzcPDQlauUg2Jll9QU4zskVf+sE3llbUx3qQbyE8YJWYoosFafqUSok4vQiZ+g==}
-    engines: {node: '>=24.10.0'}
-    peerDependencies:
-      zod: ^4.0.0
-    peerDependenciesMeta:
-      zod:
-        optional: true
 
   '@containerbase/base@15.1.48':
     resolution: {integrity: sha512-FGq96NItt0VLS6GK8A4CKs5sp4lJ69M+3w6zroMnhBh1uU6c9inQG7XwNMfyoKqFZzr2emUhxxa/VWB179+wWg==}
@@ -2580,12 +2571,6 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.36(zod@4.6.7)':
-    dependencies:
-      semver: 7.8.6
-    optionalDependencies:
-      zod: 4.6.7
-
   '@containerbase/base@15.1.48(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
@@ -2913,7 +2898,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.36(zod@4.6.7)
+      '@containerbase/base': 15.1.48(zod@4.6.7)
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
