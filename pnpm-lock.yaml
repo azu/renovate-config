@@ -9,7 +9,7 @@ importers:
   .:
     devDependencies:
       renovate:
-        specifier: ^45.57.0
+        specifier: ^45.57.3
         version: 45.60.6(typanion@3.14.0)
 
 packages:
@@ -146,15 +146,6 @@ packages:
 
   '@cdktf/hcl2json@0.21.0':
     resolution: {integrity: sha512-cwX3i/mSJI/cRrtqwEPRfawB7pXgNioriSlkvou8LWiCrrcDe9ZtTbAbu8W1tEJQpe1pnX9VEgpzf/BbM7xF8Q==}
-
-  '@containerbase/base@15.1.61':
-    resolution: {integrity: sha512-7Dy3bFvjQy6VxTKzr3GzsFI3ZI+1dIkZ0I59M1T0G8KHUWbnB5Ex5sWLylhey++neQJjpW7yp2n6ysu843F6YA==}
-    engines: {node: '>=24.10.0'}
-    peerDependencies:
-      zod: ^4.0.0
-    peerDependenciesMeta:
-      zod:
-        optional: true
 
   '@containerbase/base@15.1.72':
     resolution: {integrity: sha512-a+2tjroUYM5ncWKS8cydVoICT+wNbWenSJ6fb1OJY/nw81Es7Ce7tGROIb0etPW9volFTgtMzVW9/Voq0yTcUg==}
@@ -722,10 +713,6 @@ packages:
 
   brace-expansion@1.1.11:
     resolution: {integrity: sha512-iCuPHDFgrHX7H2vEI/5xpz07zSHB00TpugqhmYtVmMO6518mCuRMoOYFldEBl0g187ufozdaHgWKcYFb61qGiA==}
-
-  brace-expansion@5.1.0:
-    resolution: {integrity: sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==}
-    engines: {node: 20 || >=22}
 
   brace-expansion@5.1.6:
     resolution: {integrity: sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==}
@@ -2572,12 +2559,6 @@ snapshots:
     dependencies:
       fs-extra: 11.3.0
 
-  '@containerbase/base@15.1.61(zod@4.6.7)':
-    dependencies:
-      semver: 7.8.6
-    optionalDependencies:
-      zod: 4.6.7
-
   '@containerbase/base@15.1.72(zod@4.6.7)':
     dependencies:
       semver: 7.8.6
@@ -2905,7 +2886,7 @@ snapshots:
 
   '@renovatebot/osv-offline-db@4.5.13(zod@4.6.7)':
     dependencies:
-      '@containerbase/base': 15.1.61(zod@4.6.7)
+      '@containerbase/base': 15.1.72(zod@4.6.7)
       debug: 4.4.3
     transitivePeerDependencies:
       - supports-color
@@ -3179,10 +3160,6 @@ snapshots:
       balanced-match: 1.0.2
       concat-map: 0.0.1
     optional: true
-
-  brace-expansion@5.1.0:
-    dependencies:
-      balanced-match: 4.0.3
 
   brace-expansion@5.1.6:
     dependencies:
@@ -4239,7 +4216,7 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
-      brace-expansion: 5.1.0
+      brace-expansion: 5.1.6
 
   minimatch@11.0.22:
     dependencies:
